@@ -2,5 +2,18 @@
   "name": "llm-wiki",
   "version": "0.1.0",
   "description": "Query your Obsidian LLM Wiki vault, read-only, with grounded answers and interoperable [[wiki-link]] citations.",
-  "skills": "./skills/"
+  "author": {
+    "name": "A-NGJ"
+  },
+  "homepage": "https://github.com/A-NGJ/claude-llm-wiki",
+  "repository": "https://github.com/A-NGJ/claude-llm-wiki",
+  "license": "MIT",
+  "skills": "./skills/",
+  "permissions": {
+    "allow": [
+      "Bash(qmd:*)",
+      "Bash(rg:*)",
+      "Bash(command -v:*)"
+    ]
+  }
 }

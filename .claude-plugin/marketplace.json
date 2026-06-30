@@ -1,0 +1,25 @@
+{
+  "name": "llm-wiki",
+  "owner": {
+    "name": "A-NGJ",
+    "url": "https://github.com/A-NGJ"
+  },
+  "metadata": {
+    "description": "Self-hosted marketplace for the llm-wiki Claude Code plugin — read-only query of an Obsidian LLM Wiki vault."
+  },
+  "plugins": [
+    {
+      "name": "llm-wiki",
+      "source": ".",
+      "description": "Query your Obsidian LLM Wiki vault, read-only, with grounded answers and interoperable [[wiki-link]] citations.",
+      "version": "0.1.0",
+      "author": {
+        "name": "A-NGJ",
+        "url": "https://github.com/A-NGJ"
+      },
+      "homepage": "https://github.com/A-NGJ/claude-llm-wiki",
+      "repository": "https://github.com/A-NGJ/claude-llm-wiki",
+      "license": "MIT"
+    }
+  ]
+}
