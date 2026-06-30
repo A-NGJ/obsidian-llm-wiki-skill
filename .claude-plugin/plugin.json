@@ -1,0 +1,6 @@
+{
+  "name": "llm-wiki",
+  "version": "0.1.0",
+  "description": "Query your Obsidian LLM Wiki vault, read-only, with grounded answers and interoperable [[wiki-link]] citations.",
+  "skills": "./skills/"
+}
