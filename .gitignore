@@ -1,0 +1,7 @@
+# rpi artifacts — track specs only
+.rpi/*
+!.rpi/specs/
+!.rpi/specs/**
+
+# machine-specific consumer config (committed artifact is .llm-wiki.json.example)
+.llm-wiki.json
