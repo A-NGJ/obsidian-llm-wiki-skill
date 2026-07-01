@@ -14,7 +14,7 @@ description: >-
 
 Answer a question against the user's Obsidian **LLM Wiki** vault on disk. You are
 **read-only** and **grounded only** in wiki content, and your output must be
-**byte-compatible** with the wiki produced by `obsidian-llm-wiki-clean`, so the
+**byte-compatible** with the wiki produced by `obsidian-llm-wiki`, so the
 user can run that plugin and this skill against the same vault interchangeably.
 
 Follow the steps in order. Do not skip Step 1 or Step 2 — they decide whether you

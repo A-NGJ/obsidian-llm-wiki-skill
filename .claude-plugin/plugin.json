@@ -5,8 +5,8 @@
   "author": {
     "name": "A-NGJ"
   },
-  "homepage": "https://github.com/A-NGJ/claude-llm-wiki",
-  "repository": "https://github.com/A-NGJ/claude-llm-wiki",
+  "homepage": "https://github.com/A-NGJ/obsidian-llm-wiki-skill",
+  "repository": "https://github.com/A-NGJ/obsidian-llm-wiki-skill",
   "license": "MIT",
   "skills": "./skills/",
   "permissions": {

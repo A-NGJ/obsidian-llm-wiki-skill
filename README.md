@@ -4,7 +4,7 @@ A Claude Code **plugin** with a single **skill, `wiki-query`**, that answers
 questions directly against an Obsidian **LLM Wiki** vault on disk.
 
 It is **read-only** and **fully interoperable** with the on-disk format produced by
-the [`obsidian-llm-wiki-clean`](https://github.com/A-NGJ) plugin: it reads the
+the [`obsidian-llm-wiki`](https://github.com/green-dalii/obsidian-llm-wiki) plugin: it reads the
 vault's markdown, retrieves the most relevant pages, and replies grounded **only**
 in wiki content with Obsidian `[[wiki-link]]` citations and a `## References`
 section — in the exact conventions the Obsidian plugin emits, so you can run both
@@ -29,12 +29,12 @@ against the same vault interchangeably.
 ## Install
 
 ```text
-/plugin marketplace add /path/to/claude-llm-wiki
+/plugin marketplace add A-NGJ/obsidian-llm-wiki-skill
 /plugin install llm-wiki
 ```
 
-(Replace `/path/to/claude-llm-wiki` with this repository's path. Once published you
-can point `/plugin marketplace add` at the GitHub repo instead.)
+(To install from a local clone instead, point `/plugin marketplace add` at the
+repository directory rather than the GitHub slug.)
 
 After installing, the skill appears as `llm-wiki:wiki-query`.
 
@@ -121,7 +121,7 @@ map + body grep — you still get a correct, cited answer.
 - **Grounded**: answers come only from loaded wiki content; gaps are reported
   honestly.
 - **Interoperable**: links and the `## References` section match the
-  `obsidian-llm-wiki-clean` conventions.
+  `obsidian-llm-wiki` conventions.
 
 ## Scope
 
